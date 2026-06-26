@@ -44,7 +44,24 @@ nav a {
 nav a:hover {
   color: #ff2e63;
 }
+.gradient-text {
+  background: linear-gradient(
+    90deg,
+    #ff0000,
+    #ff9900,
+    #ffff00,
+    #00ff00,
+    #0099ff,
+    #9900ff
+  );
 
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+
+  font-size: 60px;
+  font-weight: bold;
+}
 /* Video background */
 .video-bg {
   position: relative;
